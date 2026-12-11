@@ -6,7 +6,7 @@ Helper to run daemons as systemd notify services
 ```
 sd-ready-watch <regex> <command> [args...]
 ```
-Run `command` and if `regex` matches stdout/stderr notifies systemd.
+Run `command` and if `regex` matches stdout/stderr notifies systemd, e.g. :
 ```
 [Service]
 Type=notify
